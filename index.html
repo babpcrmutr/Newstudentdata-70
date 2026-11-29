@@ -7,7 +7,7 @@
   <style>
     :root { --navy:#12345a; --blue:#1769aa; --teal:#1c9a91; --gold:#e8ad43; --ink:#213247; --muted:#718096; --line:#e5ebf1; --bg:#f3f6fa; --white:#fff; }
     * { box-sizing:border-box }
-    body { margin:0; background:linear-gradient(rgba(243,246,250,.82),rgba(243,246,250,.86)),url("assets/page-background.png") center top / cover fixed; color:var(--ink); font:15px/1.55 "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif }
+    body { margin:0; background:linear-gradient(rgba(243,246,250,.82),rgba(243,246,250,.86)),url("page-background.png") center top / cover fixed; color:var(--ink); font:15px/1.55 "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif }
     button,input,select { font:inherit }
     .site-cover{width:100%;height:clamp(110px,25vw,400px);overflow:hidden;background:linear-gradient(115deg,#102f52,#1769aa 70%,#2188b0)}.site-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.site-cover.image-missing{display:grid;place-items:center;padding:24px;text-align:center;color:#fff}.site-cover.image-missing::after{content:"คณะบริหารธุรกิจ\A มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์\A บพิตรพิมุข จักรวรรดิ";white-space:pre-line;font-weight:750;font-size:clamp(18px,3vw,36px);line-height:1.6;text-shadow:0 2px 8px #09213a66}
     .topbar { position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#102f52 5%,#1769aa 72%,#2188b0);color:white;min-height:112px;padding:18px max(24px,calc((100vw - 1240px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px }
@@ -49,7 +49,7 @@
   </style>
 </head>
 <body>
-  <div class="site-cover"><img src="assets/header.jpg" alt="คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ บพิตรพิมุข จักรวรรดิ" onerror="this.closest('.site-cover').classList.add('image-missing');this.remove()"></div>
+  <div class="site-cover"><img src="header.jpg" alt="คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ บพิตรพิมุข จักรวรรดิ" onerror="this.closest('.site-cover').classList.add('image-missing');this.remove()"></div>
   <header class="topbar">
     <div class="brand"><div class="logo">🎓</div><div><h1>ระบบติดตามผู้สมัครเข้าศึกษาต่อ</h1><div class="subtitle">คณะบริหารธุรกิจ · บพิตรพิมุข จักรวรรดิ</div></div></div>
     <div class="top-actions"><button class="report-button" id="toggleReport" aria-expanded="false" aria-controls="reportSection">📊 รายงานจำนวนนักศึกษาใหม่</button><button class="schedule-button" id="toggleSchedule" aria-expanded="false" aria-controls="scheduleSection">📅 กำหนดการรายงานตัว</button><button class="source-button" id="toggleSource" aria-expanded="false" aria-controls="sourceSection">📣 ช่องทางรับข่าวสาร</button><span class="year-pill">ปีการศึกษา 2570</span></div>
