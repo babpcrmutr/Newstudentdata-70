@@ -7,7 +7,7 @@
   <style>
     :root { --navy:#12345a; --blue:#1769aa; --teal:#1c9a91; --gold:#e8ad43; --ink:#213247; --muted:#718096; --line:#e5ebf1; --bg:#f3f6fa; --white:#fff; }
     * { box-sizing:border-box }
-    body { margin:0; background:linear-gradient(rgba(243,246,250,.82),rgba(243,246,250,.86)),url("page-background.png") center top / cover fixed; color:var(--ink); font:15px/1.55 "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif }
+    body { margin:0; background:linear-gradient(rgba(243,246,250,.82),rgba(243,246,250,.86)),url("page-background(1).png") center top / cover fixed; color:var(--ink); font:15px/1.55 "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif }
     button,input,select { font:inherit }
     .site-cover{width:100%;height:clamp(110px,25vw,400px);overflow:hidden;background:linear-gradient(115deg,#102f52,#1769aa 70%,#2188b0)}.site-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.site-cover.image-missing{display:grid;place-items:center;padding:24px;text-align:center;color:#fff}.site-cover.image-missing::after{content:"คณะบริหารธุรกิจ\A มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์\A บพิตรพิมุข จักรวรรดิ";white-space:pre-line;font-weight:750;font-size:clamp(18px,3vw,36px);line-height:1.6;text-shadow:0 2px 8px #09213a66}
     .topbar { position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#102f52 5%,#1769aa 72%,#2188b0);color:white;min-height:112px;padding:18px max(24px,calc((100vw - 1240px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px }
@@ -36,7 +36,7 @@
     .round-deadline-info{margin:12px 16px;padding:14px 16px;border:1px solid #b9d7ed;border-radius:12px;background:#eff7fd;color:var(--navy)}.round-deadline-info[hidden]{display:none}.round-deadline-info strong{display:block;font-size:17px}.round-deadline-info span{display:block;margin-top:4px;font-size:14px}.round-deadline-info .schedule-link{margin-top:10px}
     .detail-panel{background:white;border:1px solid var(--line);border-radius:15px;margin-top:22px;overflow:hidden}.detail-title{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 18px;border-bottom:1px solid var(--line)}.detail-title h2{font-size:17px;margin:0}.detail-title p{color:var(--muted);font-size:12px;margin:3px 0 0}
     .detail-stats{display:flex;gap:20px;flex-wrap:wrap;padding:12px 18px;background:#f9fbfd;border-bottom:1px solid var(--line);font-size:13px}.detail-stats b{color:var(--navy)}
-    .table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:920px}th,td{padding:11px 14px;border-bottom:1px solid #edf1f5;text-align:left;font-size:13px;white-space:nowrap}th{background:#f8fafc;color:#5c6e80;font-weight:650;position:sticky;top:0}tbody tr:hover{background:#f8fbfe}.empty{text-align:center;color:var(--muted);padding:30px}
+    .table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:920px}.applicant-table{min-width:1420px}.applicant-table td.operation-date{white-space:normal;min-width:155px;vertical-align:top}.applicant-table td.operation-link{min-width:170px}.applicant-table .schedule-link{white-space:nowrap}th,td{padding:11px 14px;border-bottom:1px solid #edf1f5;text-align:left;font-size:13px;white-space:nowrap}th{background:#f8fafc;color:#5c6e80;font-weight:650;position:sticky;top:0}tbody tr:hover{background:#f8fbfe}.empty{text-align:center;color:var(--muted);padding:30px}
     .badge{display:inline-flex;align-items:center;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:650}.ok{background:#e7f6ef;color:#20744e}.pending{background:#fff4dd;color:#946813}.no{background:#f0f2f5;color:#6e7782}
     .pagination{padding:12px 16px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.page-buttons{display:flex;gap:6px}.page-buttons button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 9px;cursor:pointer;color:var(--ink)}.page-buttons button:disabled{opacity:.45;cursor:default}
     .footnote{font-size:12px;color:var(--muted);margin-top:16px}
@@ -49,13 +49,12 @@
   </style>
 </head>
 <body>
-  <div class="site-cover"><img src="header.jpg" alt="คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ บพิตรพิมุข จักรวรรดิ" onerror="this.closest('.site-cover').classList.add('image-missing');this.remove()"></div>
+  <div class="site-cover"><img src="header(1).jpg" alt="คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ บพิตรพิมุข จักรวรรดิ" onerror="this.closest('.site-cover').classList.add('image-missing');this.remove()"></div>
   <header class="topbar">
     <div class="brand"><div class="logo">🎓</div><div><h1>ระบบติดตามผู้สมัครเข้าศึกษาต่อ</h1><div class="subtitle">คณะบริหารธุรกิจ · บพิตรพิมุข จักรวรรดิ</div></div></div>
     <div class="top-actions"><button class="report-button" id="toggleReport" aria-expanded="false" aria-controls="reportSection">📊 รายงานจำนวนนักศึกษาใหม่</button><button class="schedule-button" id="toggleSchedule" aria-expanded="false" aria-controls="scheduleSection">📅 กำหนดการรายงานตัว</button><button class="source-button" id="toggleSource" aria-expanded="false" aria-controls="sourceSection">📣 ช่องทางรับข่าวสาร</button><span class="year-pill">ปีการศึกษา 2570</span></div>
   </header>
   <main class="wrap">
-    <div class="notice"><span>🔒</span><div><b>ข้อมูลจากชีตสาขา</b> หน้าเว็บแสดงรายชื่อและสถานะโดยไม่แสดงเบอร์โทรศัพท์ หากเผยแพร่แท็บเป็น CSV ข้อมูลดิบในแท็บอาจเปิดดูได้ ควรใช้ระบบยืนยันตัวตนก่อนนำไปใช้งานจริง</div></div>
     <section class="schedule-panel" id="scheduleSection" hidden>
       <div class="detail-title"><div><h2>กำหนดการรายงานตัว</h2><p id="scheduleStatus">กำลังเชื่อมข้อมูลจากชีตกำหนดการ…</p></div><button class="btn secondary" id="closeSchedule">ปิดตาราง</button></div>
       <div class="schedule-caption">ค้นหาตามรอบที่ประกาศ เพื่อดูวันสุดท้ายที่นักศึกษารายงานตัวได้</div>
@@ -83,7 +82,7 @@
           <select id="branchSelect" aria-label="เลือกสาขาวิชา"></select>
           <select id="statusFilter" disabled><option value="all">ทุกสถานะ</option><option value="reported">รายงานตัวแล้ว</option><option value="notReported">ยังไม่รายงานตัว</option><option value="paid">ชำระเงินแล้ว</option><option value="pending">ยังไม่ชำระ</option></select>
         </div>
-        <div class="table-wrap"><table><thead><tr><th>ลำดับ</th><th>รหัสนักศึกษา</th><th>ชื่อ–นามสกุล</th><th>รอบสมัคร</th><th>สถานะรายงานตัว</th><th>สถานะชำระค่าเทอม</th></tr></thead><tbody id="applicantRows"><tr><td class="empty" colspan="6">เลือกสาขาวิชาเพื่อดูรายชื่อ</td></tr></tbody></table></div>
+        <div class="table-wrap"><table class="applicant-table"><thead><tr><th>ลำดับ</th><th>รหัสนักศึกษา</th><th>ชื่อ–นามสกุล</th><th>รอบสมัคร</th><th>สถานะรายงานตัว</th><th>สถานะชำระค่าเทอม</th><th>แจ้งผลทางอีเมล์</th><th>โทรติดตามการรายงานตัว</th><th>ลิงก์ประกาศผลผ่าน Facebook</th></tr></thead><tbody id="applicantRows"><tr><td class="empty" colspan="9">เลือกสาขาวิชาเพื่อดูรายชื่อ</td></tr></tbody></table></div>
         <div class="pagination"><span id="pageInfo">—</span><div class="page-buttons"><button id="prevPage" disabled>ก่อนหน้า</button><button id="nextPage" disabled>ถัดไป</button></div></div>
       </section>
     </section>
@@ -121,47 +120,84 @@
     function renderBranchOptions(){document.querySelector('#branchSelect').innerHTML=programs.map(p=>`<option value="${escapeHTML(p.code)}">${escapeHTML(p.name)}</option>`).join('');}
     function badge(v){let c=(v==='รายงานตัวแล้ว'||v==='ชำระค่าเทอมเต็มจำนวน')?'ok':(v==='ชำระบางส่วน'||v==='ยังไม่ระบุ')?'pending':'no';return `<span class="badge ${c}">${escapeHTML(v)}</span>`}
     function filteredApplicants(){let arr=selected?.applicants||[];const f=document.querySelector('#statusFilter').value;if(f==='reported')arr=arr.filter(r=>r[3]==='รายงานตัวแล้ว');if(f==='notReported')arr=arr.filter(r=>r[3]==='ยังไม่รายงานตัว');if(f==='paid')arr=arr.filter(r=>r[4]!=='ยังไม่ชำระ');if(f==='pending')arr=arr.filter(r=>r[4]==='ยังไม่ชำระ');return arr}
-    function renderApplicants(){const all=filteredApplicants(),max=Math.max(1,Math.ceil(all.length/pageSize)),start=(page-1)*pageSize;const view=all.slice(start,start+pageSize);document.querySelector('#applicantRows').innerHTML=view.length?view.map((r,i)=>`<tr><td>${start+i+1}</td><td>${escapeHTML(r[0])}</td><td>${escapeHTML(r[1])}</td><td>${r[2]?`<button type="button" class="round-link" data-round="${escapeHTML(r[2])}" title="กดเพื่อดูวันสิ้นสุดการรายงานตัว">${escapeHTML(r[2])}</button>`:'—'}</td><td>${badge(r[3])}</td><td>${badge(r[4])}</td></tr>`).join(''):`<tr><td class="empty" colspan="6">${selected?'ไม่พบข้อมูลในแท็บนี้ หรือยังไม่ได้เปิดเผยแท็บสาขาเพื่ออ่านข้อมูล':'เลือกสาขาวิชาเพื่อดูรายชื่อ'}</td></tr>`;document.querySelectorAll('.round-link').forEach(el=>el.onclick=()=>openScheduleForRound(el.dataset.round));document.querySelector('#pageInfo').textContent=all.length?`แสดงลำดับ ${start+1}–${Math.min(start+pageSize,all.length)} จาก ${all.length} รายชื่อ`:'ไม่มีรายการ';document.querySelector('#prevPage').disabled=page<=1;document.querySelector('#nextPage').disabled=page>=max}
+    function scheduleForRound(roundText){const number=(String(roundText||'').match(/(\d+)/)||[])[1];return number?scheduleRows.find(item=>(String(item.round||'').match(/(\d+)/)||[])[1]===number):null}
+    function actionDateCell(values){return `<td class="operation-date">${values?.length?values.map(escapeHTML).join('<br>'):'—'}</td>`}
+    function scheduleActionCells(roundText){
+      const item=scheduleForRound(roundText);
+      if(!item)return '<td class="operation-date">—</td><td class="operation-date">—</td><td class="operation-link">—</td>';
+      let announcement='—';
+      if(item.link){try{const url=new URL(item.link);if(url.protocol==='https:')announcement=`${item.announce?`<span>${escapeHTML(item.announce)}</span><br>`:''}<a class="schedule-link" href="${escapeHTML(url.href)}" target="_blank" rel="noopener noreferrer">เปิดประกาศ</a>`}catch{}}
+      else if(item.announce)announcement=escapeHTML(item.announce);
+      const emailInstruction=(item.instructions||[]).find(([label])=>/อีเมล/.test(label))?.[1];
+      const callInstruction=(item.instructions||[]).find(([label])=>/โทรศัพท์ติดตาม/.test(label))?.[1];
+      const emailDates=item.emailDates?.length?item.emailDates:(emailInstruction?[emailInstruction]:[]);
+      const callDates=item.callDates?.length?item.callDates:(callInstruction?[callInstruction]:[]);
+      return `${actionDateCell(emailDates)}${actionDateCell(callDates)}<td class="operation-link">${announcement}</td>`;
+    }
+    function renderApplicants(){
+      const all=filteredApplicants(),max=Math.max(1,Math.ceil(all.length/pageSize)),start=(page-1)*pageSize,view=all.slice(start,start+pageSize);
+      if(selected&&!scheduleLoaded&&!scheduleLoadFailed&&!scheduleActionLoadStarted){scheduleActionLoadStarted=true;loadSchedule().then(()=>{if(selected)renderApplicants()})}
+      document.querySelector('#applicantRows').innerHTML=view.length?view.map((r,i)=>`<tr><td>${start+i+1}</td><td>${escapeHTML(r[0])}</td><td>${escapeHTML(r[1])}</td><td>${r[2]?`<button type="button" class="round-link" data-round="${escapeHTML(r[2])}" title="กดเพื่อดูวันสิ้นสุดการรายงานตัว">${escapeHTML(r[2])}</button>`:'—'}</td><td>${badge(r[3])}</td><td>${badge(r[4])}</td>${scheduleLoaded?scheduleActionCells(r[2]):scheduleLoadFailed?'<td colspan="3" class="operation-date">ไม่สามารถโหลดกำหนดการได้</td>':'<td colspan="3" class="operation-date">กำลังโหลดกำหนดการ…</td>'}</tr>`).join(''):`<tr><td class="empty" colspan="9">${selected?'ไม่พบข้อมูลในแท็บนี้ หรือยังไม่ได้เปิดเผยแท็บสาขาเพื่ออ่านข้อมูล':'เลือกสาขาวิชาเพื่อดูรายชื่อ'}</td></tr>`;
+      document.querySelectorAll('.round-link').forEach(el=>el.onclick=()=>openScheduleForRound(el.dataset.round));
+      document.querySelector('#pageInfo').textContent=all.length?`แสดงลำดับ ${start+1}–${Math.min(start+pageSize,all.length)} จาก ${all.length} รายชื่อ`:'ไม่มีรายการ';document.querySelector('#prevPage').disabled=page<=1;document.querySelector('#nextPage').disabled=page>=max
+    }
     function parseCSV(text){const rows=[];let row=[],cell='',quoted=false;for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'&&text[i+1]==='"'&&quoted){cell+='"';i++}else if(c==='"')quoted=!quoted;else if(c===','&&!quoted){row.push(cell);cell=''}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell=''}else cell+=c}row.push(cell);if(row.some(x=>x.trim()))rows.push(row);return rows}
     const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    let scheduleLoaded=false, scheduleRows=[];
+    let scheduleLoaded=false, scheduleLoadFailed=false, scheduleRows=[], scheduleActionLoadStarted=false;
     function parseThaiDate(value){const m=String(value||'').trim().match(/^(\d{1,2})\s+(มกราคม|กุมภาพันธ์|มีนาคม|เมษายน|พฤษภาคม|มิถุนายน|กรกฎาคม|สิงหาคม|กันยายน|ตุลาคม|พฤศจิกายน|ธันวาคม)\s+(\d{4})$/);if(!m)return null;const months=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];return new Date(Number(m[3])-543,months.indexOf(m[2]),Number(m[1]))}
     function formatThaiDate(date){return date?new Intl.DateTimeFormat('th-TH',{day:'numeric',month:'long',year:'numeric'}).format(date):''}
     function parseThaiDateEnd(value){const months='มกราคม|กุมภาพันธ์|มีนาคม|เมษายน|พฤษภาคม|มิถุนายน|กรกฎาคม|สิงหาคม|กันยายน|ตุลาคม|พฤศจิกายน|ธันวาคม';const matches=[...String(value||'').matchAll(new RegExp(`(\\d{1,2})\\s+(${months})\\s+(\\d{4})`,'g'))];if(!matches.length)return parseThaiDate(value);const m=matches[matches.length-1];return parseThaiDate(`${m[1]} ${m[2]} ${m[3]}`)}
     function renderSelectedSchedule(){const select=document.querySelector('#scheduleSelect'),holder=document.querySelector('#scheduleMonths'),instructions=document.querySelector('#scheduleInstructions'),index=Number(select.value);instructions.hidden=true;instructions.innerHTML='';if(!Number.isInteger(index)||!scheduleRows[index]){holder.innerHTML='<div class="empty">เลือกรอบที่ประกาศเพื่อดูวันสุดท้ายของการรายงานตัว</div>';return}const item=scheduleRows[index];let linkButton='';if(item.link){try{const u=new URL(item.link);if(u.protocol==='https:')linkButton=`<div class="schedule-result-link"><a class="schedule-link" href="${escapeHTML(u.href)}" target="_blank" rel="noopener noreferrer">กดเพื่อเปิดลิงก์ประกาศ</a></div>`}catch{}}holder.innerHTML=`<section class="schedule-month"><div class="schedule-items"><article class="schedule-item"><div class="schedule-item-title">${escapeHTML(item.round)}<span>${escapeHTML(item.month||'ปีการศึกษา 2570')}</span></div><div class="schedule-result"><span>นักศึกษารายงานตัวได้ถึง</span><strong>${escapeHTML(item.reportUntil||'ไม่พบข้อมูลวันสิ้นสุด')}</strong>${linkButton}</div></article></div></section>`}
-    async function loadSchedule(){
-      if(scheduleLoaded)return;
+    async function loadSchedule(refresh=false){
+      if(scheduleLoaded&&!refresh)return;
       const status=document.querySelector('#scheduleStatus');
+      scheduleLoadFailed=false;
       try{
         const url=`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/export?format=csv&gid=${SCHEDULE_GID}`;
         const response=await fetch(url);if(!response.ok)throw Error('โหลดชีตไม่ได้');
         const rows=parseCSV(await response.text());
         const headerIndex=rows.findIndex(r=>r.some(c=>c.trim()==='เดือน')&&r.some(c=>/ส่งรายชื่อ/.test(c)));
         if(headerIndex<0)throw Error('ไม่พบหัวตารางกำหนดการ');
-        const header=rows[headerIndex],body=rows.slice(headerIndex+1).filter(r=>r.some(v=>v.trim()));
+        const header=rows[headerIndex],body=rows.slice(headerIndex+1).filter(r=>r.some(v=>String(v||'').trim()));
         const idx={month:header.findIndex(v=>v.trim()==='เดือน'),submit:header.findIndex(v=>/ส่งรายชื่อ/.test(v)),emailDate:header.findIndex(v=>/แจ้งผลทางอีเมล/.test(v)),call:header.findIndex(v=>/โทรศัพท์ติดตาม/.test(v)),report:header.findIndex(v=>/สามารถรายงานตัว|นักศึกษาสามารถรายงานตัว/.test(v)),round:header.findIndex(v=>/รอบที่ประกาศ/.test(v)),announce:header.findIndex(v=>/วันที่ประกาศ/.test(v)),link:header.findIndex(v=>/ลิงก์ประกาศ/.test(v))};
-        const cell=(r,i)=>i>=0?(r[i]||'').trim():'';
-        const instructionRow=body.find(r=>r.some(v=>/ทุกวัน/.test(v)));
-        const instructions=instructionRow?[["ส่งรายชื่อผู้ผ่านการสัมภาษณ์",cell(instructionRow,idx.submit)],["แจ้งผลทางอีเมล",cell(instructionRow,idx.emailDate)],["โทรศัพท์ติดตาม",cell(instructionRow,idx.call)]].filter(x=>x[1]):[];
-        const datedRows=body.filter(r=>cell(r,idx.submit)&&!/ทุกวัน/.test(cell(r,idx.submit)));
-        const rangeRows=datedRows.some(r=>/\d/.test(cell(r,idx.submit))&&/[–-]/.test(cell(r,idx.submit)));
-        if(rangeRows){
-          let lastMonth='',lastRound='',lastAnnounce='',lastLink='';
-          const rowsByRound=new Map();
-          datedRows.forEach(r=>{const month=cell(r,idx.month)||lastMonth,round=cell(r,idx.round)||lastRound,announce=cell(r,idx.announce)||lastAnnounce,link=cell(r,idx.link)||lastLink;lastMonth=month;lastRound=round;lastAnnounce=announce;lastLink=link;if(!round)return;const submit=cell(r,idx.submit),emailDate=cell(r,idx.emailDate),call=cell(r,idx.call),report=cell(r,idx.report);let item=rowsByRound.get(round);if(!item){item={round,month,announce,link,submitRanges:[],emailDates:[],callDates:[],reportUntilDate:null,instructions};rowsByRound.set(round,item)}item.month=month||item.month;item.announce=announce||item.announce;item.link=link||item.link;if(submit)item.submitRanges.push(submit);if(emailDate)item.emailDates.push(emailDate);if(call)item.callDates.push(call);const end=parseThaiDateEnd(report);if(end&&(!item.reportUntilDate||end>item.reportUntilDate))item.reportUntilDate=end;});
-          scheduleRows=[...rowsByRound.values()].map(item=>({...item,reportUntil:item.reportUntilDate?formatThaiDate(item.reportUntilDate):''}));
-        }else{
-          const oldRows=datedRows.filter(r=>parseThaiDate(cell(r,idx.submit)));let lastMonth='',lastRound='',lastAnnounce='',lastLink='';const rowsByRound=new Map();
-          oldRows.forEach(r=>{const month=cell(r,idx.month)||lastMonth,round=cell(r,idx.round)||lastRound,announce=cell(r,idx.announce)||lastAnnounce,link=cell(r,idx.link)||lastLink;lastMonth=month;lastRound=round;lastAnnounce=announce;lastLink=link;if(!round)return;const submit=cell(r,idx.submit),emailDate=cell(r,idx.emailDate),call=cell(r,idx.call),report=cell(r,idx.report);let item=rowsByRound.get(round);if(!item){item={round,month,announce,link,submitRanges:[],emailDates:[],callDates:[],reportUntilDate:null,instructions};rowsByRound.set(round,item)}if(submit)item.submitRanges.push(submit);if(emailDate)item.emailDates.push(emailDate);if(call)item.callDates.push(call);const end=parseThaiDateEnd(report);if(end&&(!item.reportUntilDate||end>item.reportUntilDate))item.reportUntilDate=end;});
-          scheduleRows=[...rowsByRound.values()].map(item=>({...item,reportUntil:item.reportUntilDate?formatThaiDate(item.reportUntilDate):''}));
-        }
-        const select=document.querySelector('#scheduleSelect');select.innerHTML='<option value="">— เลือกรอบที่ประกาศ —</option>'+scheduleRows.map((item,i)=>`<option value="${i}">${escapeHTML(item.round||item.rangeLabel)}</option>`).join('');
+        const cell=(r,i)=>i>=0?String(r[i]||'').trim():'';
+        const instructionRow=body.find(r=>r.some(v=>/ทุกวัน/.test(String(v||''))));
+        const instructions=instructionRow?[['ส่งรายชื่อผู้ผ่านการสัมภาษณ์',cell(instructionRow,idx.submit)],['แจ้งผลทางอีเมล',cell(instructionRow,idx.emailDate)],['โทรศัพท์ติดตาม',cell(instructionRow,idx.call)]].filter(x=>x[1]):[];
+        const rowsByRound=new Map();let lastMonth='',lastRound='',lastAnnounce='',lastLink='';
+        body.forEach(r=>{
+          if(r===instructionRow)return;
+          const submit=cell(r,idx.submit),emailDate=cell(r,idx.emailDate),call=cell(r,idx.call),report=cell(r,idx.report),roundCell=cell(r,idx.round),announceCell=cell(r,idx.announce),linkCell=cell(r,idx.link);
+          const hasScheduleData=[submit,emailDate,call,report,roundCell,announceCell,linkCell].some(Boolean);if(!hasScheduleData)return;
+          const month=cell(r,idx.month)||lastMonth;
+          if(month)lastMonth=month;
+          if(roundCell&&roundCell!==lastRound){lastAnnounce='';lastLink=''}
+          const round=roundCell||lastRound;
+          if(roundCell)lastRound=roundCell;
+          const announce=announceCell||lastAnnounce,link=linkCell||lastLink;
+          if(announceCell)lastAnnounce=announceCell;
+          if(linkCell)lastLink=linkCell;
+          if(!/รอบ/.test(round))return;
+          const cleanRound=round.replace(/รอบที่ี่/g,'รอบที่');
+          const roundNumber=(cleanRound.match(/(\d+)/)||[])[1];
+          const key=roundNumber||cleanRound;
+          let item=rowsByRound.get(key);
+          if(!item){item={round:cleanRound,month,announce:'',link:'',submitRanges:[],emailDates:[],callDates:[],reportUntilDate:null,reportUntilText:'',instructions};rowsByRound.set(key,item)}
+          item.month=month||item.month;item.announce=announce||item.announce;item.link=link||item.link;
+          if(submit&&!/ทุกวัน/.test(submit))item.submitRanges.push(submit);
+          if(emailDate)item.emailDates.push(emailDate);
+          if(call)item.callDates.push(call);
+          const end=parseThaiDateEnd(report);
+          if(end&&(!item.reportUntilDate||end>item.reportUntilDate))item.reportUntilDate=end;
+          else if(report&&!item.reportUntilText)item.reportUntilText=report;
+        });
+        scheduleRows=[...rowsByRound.values()].map(item=>({...item,reportUntil:item.reportUntilDate?formatThaiDate(item.reportUntilDate):item.reportUntilText}));
+        const select=document.querySelector('#scheduleSelect');select.innerHTML='<option value="">— เลือกรอบที่ประกาศ —</option>'+scheduleRows.map((item,i)=>`<option value="${i}">${escapeHTML(item.round)}</option>`).join('');
         select.onchange=renderSelectedSchedule;
         document.querySelector('#scheduleInstructions').hidden=true;
         document.querySelector('#scheduleMonths').innerHTML='<div class="empty">เลือกรอบที่ประกาศเพื่อดูวันสุดท้ายของการรายงานตัว</div>';
-        status.textContent=`ค้นหาได้ ${scheduleRows.length} รอบประกาศ`;
+        status.textContent=`อัปเดตข้อมูลล่าสุด · ค้นหาได้ ${scheduleRows.length} รอบประกาศ`;
         scheduleLoaded=true;
-      }catch(error){status.textContent='เชื่อมข้อมูลกำหนดการไม่สำเร็จ';document.querySelector('#scheduleSelect').innerHTML='<option value="">โหลดช่วงวันที่ไม่สำเร็จ</option>';document.querySelector('#scheduleMonths').innerHTML='<div class="empty">ตรวจสอบสิทธิ์การเข้าถึงชีตกำหนดการ</div>';console.info('โหลดกำหนดการไม่สำเร็จ',error.message)}
+      }catch(error){scheduleLoadFailed=true;status.textContent='เชื่อมข้อมูลกำหนดการไม่สำเร็จ';document.querySelector('#scheduleSelect').innerHTML='<option value="">โหลดช่วงวันที่ไม่สำเร็จ</option>';document.querySelector('#scheduleMonths').innerHTML='<div class="empty">ตรวจสอบสิทธิ์การเข้าถึงชีตกำหนดการ</div>';console.info('โหลดกำหนดการไม่สำเร็จ',error.message)}
     }
     function reportStatus(v){const s=(v||'').trim();if(/รายงานตัวแล้ว/.test(s))return 'รายงานตัวแล้ว';if(/สละสิทธิ์/.test(s))return 'สละสิทธิ์';return s||'ยังไม่รายงานตัว'}
     function paymentStatus(v){const s=(v||'').trim();if(!s)return 'ยังไม่ชำระ';if(/ยังไม่ชำระ|ไม่ชำระ|รอชำระ/.test(s))return 'ยังไม่ชำระ';if(/บางส่วน|ครึ่งหนึ่ง|50\s*%|ครึ่ง/.test(s))return 'ชำระบางส่วน';if(/เต็มจำนวน|ชำระแล้ว/.test(s))return 'ชำระค่าเทอมเต็มจำนวน';if(/ชำระ/.test(s))return 'ชำระบางส่วน';return s}
@@ -256,7 +292,7 @@
     function toggleReport(show){reportSection.hidden=!show;document.querySelector('#toggleReport').setAttribute('aria-expanded',String(show));if(show){sourceSection.hidden=true;document.querySelector('#toggleSource').setAttribute('aria-expanded','false');scheduleSection.hidden=true;document.querySelector('#toggleSchedule').setAttribute('aria-expanded','false');reportSection.scrollIntoView({behavior:'smooth',block:'start'})}}
     document.querySelector('#toggleReport').addEventListener('click',()=>toggleReport(reportSection.hidden));
     const scheduleSection=document.querySelector('#scheduleSection');
-    async function toggleSchedule(show){scheduleSection.hidden=!show;document.querySelector('#toggleSchedule').setAttribute('aria-expanded',String(show));if(show){reportSection.hidden=true;document.querySelector('#toggleReport').setAttribute('aria-expanded','false');sourceSection.hidden=true;document.querySelector('#toggleSource').setAttribute('aria-expanded','false');await loadSchedule();scheduleSection.scrollIntoView({behavior:'smooth',block:'start'})}}
+    async function toggleSchedule(show){scheduleSection.hidden=!show;document.querySelector('#toggleSchedule').setAttribute('aria-expanded',String(show));if(show){reportSection.hidden=true;document.querySelector('#toggleReport').setAttribute('aria-expanded','false');sourceSection.hidden=true;document.querySelector('#toggleSource').setAttribute('aria-expanded','false');await loadSchedule(true);if(selected)renderApplicants();scheduleSection.scrollIntoView({behavior:'smooth',block:'start'})}}
     async function openScheduleForRound(roundText){const match=String(roundText||'').match(/(\d+)/);if(!match)return;const number=match[1],box=document.querySelector('#roundDeadlineInfo');box.hidden=false;box.innerHTML='กำลังค้นหาวันสิ้นสุดการรายงานตัว…';await loadSchedule();if(!scheduleLoaded){box.innerHTML='โหลดกำหนดการรายงานตัวไม่สำเร็จ กรุณาลองใหม่';return}const index=scheduleRows.findIndex(item=>(String(item.round||'').match(/(\d+)/)||[])[1]===number);if(index<0){box.innerHTML=`ไม่พบกำหนดการรายงานตัวของรอบ ${escapeHTML(number)}`;box.scrollIntoView({behavior:'smooth',block:'center'});return}const item=scheduleRows[index];let linkButton='';if(item.link){try{const u=new URL(item.link);if(u.protocol==='https:')linkButton=`<a class="schedule-link" href="${escapeHTML(u.href)}" target="_blank" rel="noopener noreferrer">กดเพื่อเปิดลิงก์ประกาศ</a>`}catch{}}box.innerHTML=`<strong>${escapeHTML(item.round)}</strong><span>นักศึกษารายงานตัวได้ถึง ${escapeHTML(item.reportUntil||'ไม่พบข้อมูลวันสิ้นสุด')}</span>${linkButton}`;box.scrollIntoView({behavior:'smooth',block:'center'})}
     document.querySelector('#toggleSchedule').addEventListener('click',()=>toggleSchedule(scheduleSection.hidden));
     document.querySelector('#closeSchedule').addEventListener('click',()=>toggleSchedule(false));
